@@ -12,6 +12,7 @@ dependencies = [
     "langgraph-checkpoint-sqlite>=3.1.3",
     "mcp[cli]>=1.30.0",
     "python-dotenv>=1.2.4",
+    "ultralytics>=8.4.260",
 ]
 
 [project.scripts]
@@ -25,3 +26,6 @@ build-backend = "uv_build"
 dev = [
     "pytest>=9.2.0",
 ]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

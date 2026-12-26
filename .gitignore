@@ -12,3 +12,9 @@ wheels/
 .venv/
 __pycache__/
 *.pyc
+
+# Generated coding-agent runs and downloaded model weights
+evals/runs/yolo-*/
+evals/runs/yolo-summary.json
+*.pt
+.pytest_cache/
